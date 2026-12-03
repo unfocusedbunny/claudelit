@@ -3,11 +3,11 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-09-22,96140,[Bug] Poor Code Generation Quality and Insufficient Task Completion,https://github.com/anthropics/claude-code/issues/96140,(near match),False,closed
 2026-09-22,96178,Opus 4.6 regression: hallucinating dates and degraded accuracy after recent update,https://github.com/anthropics/claude-code/issues/96178,degraded,False,open
 2026-09-22,96179,Opus 4.6 regression since ~Sep 16: hallucinating dates and degraded accuracy,https://github.com/anthropics/claude-code/issues/96179,degraded,False,closed
-2026-09-22,96182,"Opus 4.6 regression since ~Sep 16 2026: precision loss, hallucinations, personality degradation",https://github.com/anthropics/claude-code/issues/96182,degradation,False,open
-2026-09-23,96205,[Bug] Opus 5.5 performance degradation - model output quality significantly below expected baseline,https://github.com/anthropics/claude-code/issues/96205,degradation; output quality,True,open
-2026-09-23,96267,[Bug] Output quality inconsistent: verbose technical jargon without summaries in multiple languages,https://github.com/anthropics/claude-code/issues/96267,output quality,False,open
+2026-09-22,96182,"Opus 4.6 regression since ~Sep 16 2026: precision loss, hallucinations, personality degradation",https://github.com/anthropics/claude-code/issues/96182,degradation,False,closed
+2026-09-23,96205,[Bug] Opus 5.5 performance degradation - model output quality significantly below expected baseline,https://github.com/anthropics/claude-code/issues/96205,degradation; output quality,True,closed
+2026-09-23,96267,[Bug] Output quality inconsistent: verbose technical jargon without summaries in multiple languages,https://github.com/anthropics/claude-code/issues/96267,output quality,False,closed
 2026-09-23,96270,[Bug] Model Regression: Unverified Claims and Accuracy Degradation,https://github.com/anthropics/claude-code/issues/96270,degradation,False,closed
-2026-09-23,96292,Consumer rights complaint: Claude Pro service degradation without notice — Directive 2019/770 non-conformity,https://github.com/anthropics/claude-code/issues/96292,degradation,False,open
+2026-09-23,96292,Consumer rights complaint: Claude Pro service degradation without notice — Directive 2019/770 non-conformity,https://github.com/anthropics/claude-code/issues/96292,degradation,False,closed
 2026-09-23,96308,Opus 4.6 regression: catastrophic output quality loss after context window summarization,https://github.com/anthropics/claude-code/issues/96308,output quality,False,open
 2026-09-24,96565,[FEATURE] Usage keeps getting worse,https://github.com/anthropics/claude-code/issues/96565,getting worse,False,closed
 2026-09-25,96939,[Bug] Poor output quality with high token consumption,https://github.com/anthropics/claude-code/issues/96939,output quality,False,closed
@@ -49,4 +49,6 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-11-12,109396,[Bug] Agent severely degraded after enabling ultramode with max effort,https://github.com/anthropics/claude-code/issues/109396,degraded,False,open
 2026-11-15,110248,[BUG] Opus 5.5: extreme degradation of work quality after Fable 5.2 release,https://github.com/anthropics/claude-code/issues/110248,degradation,True,closed
 2026-11-20,111315,"[BUG] [BUG] Severe Claude Code Pro usage degradation: 3 rate limits in 12 hours, repeated failures, ignored instructions and endless debugging loops",https://github.com/anthropics/claude-code/issues/111315,degradation,False,open
-2026-11-25,112157,The output quality increased tremendously however recently I am burning a way l…,https://github.com/anthropics/claude-code/issues/112157,output quality,True,open
+2026-11-25,112157,The output quality increased tremendously however recently I am burning a way l…,https://github.com/anthropics/claude-code/issues/112157,output quality,True,closed
+2026-12-02,113493,Did Opus 5.5 get nerfed?,https://github.com/anthropics/claude-code/issues/113493,nerfed,True,open
+2026-12-02,113529,[BUG] Performance degradation: Claude 5.5 Opus quality regressed to Opus 5 level,https://github.com/anthropics/claude-code/issues/113529,degradation,True,open
