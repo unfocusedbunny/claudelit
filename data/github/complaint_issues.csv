@@ -14,7 +14,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-09-25,97097,[Bug] Model performance degradation during legitimate development work,https://github.com/anthropics/claude-code/issues/97097,degradation,False,open
 2026-09-25,97101,[Bug] Performance degradation across recent updates,https://github.com/anthropics/claude-code/issues/97101,degradation,False,closed
 2026-09-25,97218,"Sharp increase in background API activity (~30x API-min:wall-min) in long-running web sessions + response-quality degradation, with week-over-week baseline",https://github.com/anthropics/claude-code/issues/97218,degradation,False,open
-2026-09-26,97463,[Bug] Degraded Claude model performance: Increased error rate and missing critical details,https://github.com/anthropics/claude-code/issues/97463,degraded,True,open
+2026-09-26,97463,[Bug] Degraded Claude model performance: Increased error rate and missing critical details,https://github.com/anthropics/claude-code/issues/97463,degraded,True,closed
 2026-09-28,97961,[Bug] Model performance degradation reported,https://github.com/anthropics/claude-code/issues/97961,degradation,False,closed
 2026-09-28,98016,[Bug] Agent workflow performance degradation on trivial tasks,https://github.com/anthropics/claude-code/issues/98016,degradation,False,closed
 2026-10-01,98805,[Bug] Claude Code degraded response quality and instruction following regression,https://github.com/anthropics/claude-code/issues/98805,degraded,False,open
