@@ -9,7 +9,7 @@ Every day two little robots collect:
 
 The page puts both on one timeline: [unfocusedbunny.github.io/claudelit](https://unfocusedbunny.github.io/claudelit/)
 
-I'm also watching for a hunch: a new model, or a new version of one, often seems to drop right after a wave of quality complaints or A/B-test suspicions. Releases go on the timeline too, to see if that holds and maybe guess when the next one is coming. A hunch, not a finding yet.
+I've noticed new models tend to drop right after people start complaining about quality or suspecting A/B tests. So the timeline also tracks releases, to guess when the next one is coming.
 
 ## What's in here
 
