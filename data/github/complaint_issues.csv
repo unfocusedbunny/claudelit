@@ -25,7 +25,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-10-07,100311,[Model behavior] Instruction adherence degrades after switching subscription from Pro to Max (second occurrence),https://github.com/anthropics/claude-code/issues/100311,degrades,False,open
 2026-10-07,100342,"Extreme quality degradation after Pro to Max switch: dropped fixes, flipped verdicts, unverified closures documented for 3rd time this year",https://github.com/anthropics/claude-code/issues/100342,degradation,True,open
 2026-10-08,100606,"[Bug] Opus model quality degraded significantly, suspected quantization change",https://github.com/anthropics/claude-code/issues/100606,degraded,False,open
-2026-10-09,100748,"Sustained quality regression, 7 Sep – 9 Oct 2026: agent abandons stated task, Romanian dictation leaks stale text, new-chat routing defect, model tier not honored",https://github.com/anthropics/claude-code/issues/100748,quality regression,True,open
+2026-10-09,100748,"Sustained quality regression, 7 Sep – 9 Oct 2026: agent abandons stated task, Romanian dictation leaks stale text, new-chat routing defect, model tier not honored",https://github.com/anthropics/claude-code/issues/100748,quality regression,True,closed
 2026-10-11,101337,[Bug] Model behavior degradation: generating illogical code changes,https://github.com/anthropics/claude-code/issues/101337,degradation,False,open
 2026-10-14,101971,[BUG] Models getting dumber!,https://github.com/anthropics/claude-code/issues/101971,dumber,True,closed
 2026-10-14,102086,Bug Report: Session output quality get worse near weekly Limits,https://github.com/anthropics/claude-code/issues/102086,output quality,False,open
