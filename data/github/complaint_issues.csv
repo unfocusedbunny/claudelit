@@ -8,7 +8,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-09-23,96267,[Bug] Output quality inconsistent: verbose technical jargon without summaries in multiple languages,https://github.com/anthropics/claude-code/issues/96267,output quality,False,closed
 2026-09-23,96270,[Bug] Model Regression: Unverified Claims and Accuracy Degradation,https://github.com/anthropics/claude-code/issues/96270,degradation,False,closed
 2026-09-23,96292,Consumer rights complaint: Claude Pro service degradation without notice — Directive 2019/770 non-conformity,https://github.com/anthropics/claude-code/issues/96292,degradation,False,closed
-2026-09-23,96308,Opus 4.6 regression: catastrophic output quality loss after context window summarization,https://github.com/anthropics/claude-code/issues/96308,output quality,False,open
+2026-09-23,96308,Opus 4.6 regression: catastrophic output quality loss after context window summarization,https://github.com/anthropics/claude-code/issues/96308,output quality,False,closed
 2026-09-24,96565,[FEATURE] Usage keeps getting worse,https://github.com/anthropics/claude-code/issues/96565,getting worse,False,closed
 2026-09-25,96939,[Bug] Poor output quality with high token consumption,https://github.com/anthropics/claude-code/issues/96939,output quality,False,closed
 2026-09-25,97097,[Bug] Model performance degradation during legitimate development work,https://github.com/anthropics/claude-code/issues/97097,degradation,False,closed
@@ -56,3 +56,4 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-12-07,114821,"Model produced low-quality, unthought output despite raised reasoning effort (claude-opus-5-5, claude.ai code session)",https://github.com/anthropics/claude-code/issues/114821,low quality,True,open
 2026-12-07,114984,[Bug] Token consumption increase and performance degradation with memory loss,https://github.com/anthropics/claude-code/issues/114984,degradation,False,open
 2026-12-08,115572,"[Bug] Agents ignore project standards and produce low-quality code, unverified ""done"" reports",https://github.com/anthropics/claude-code/issues/115572,low quality,False,open
+2026-12-09,115698,[Bug] Opus response quality appears degraded over the past week,https://github.com/anthropics/claude-code/issues/115698,degraded,False,open
