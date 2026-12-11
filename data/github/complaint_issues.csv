@@ -30,7 +30,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-10-14,101971,[BUG] Models getting dumber!,https://github.com/anthropics/claude-code/issues/101971,dumber,True,closed
 2026-10-14,102086,Bug Report: Session output quality get worse near weekly Limits,https://github.com/anthropics/claude-code/issues/102086,output quality,False,closed
 2026-10-18,103286,[BUG] Context window compression silently degrades coordinator memory over time,https://github.com/anthropics/claude-code/issues/103286,degrades,False,closed
-2026-10-19,103555,"[Bug] Severe quality degradation mid-session, suspected silent model switch",https://github.com/anthropics/claude-code/issues/103555,degradation,False,open
+2026-10-19,103555,"[Bug] Severe quality degradation mid-session, suspected silent model switch",https://github.com/anthropics/claude-code/issues/103555,degradation,False,closed
 2026-10-20,103750,[Bug] Output quality degradation in code generation over time,https://github.com/anthropics/claude-code/issues/103750,degradation; output quality,False,closed
 2026-10-22,104171,"wHY THE[Bug] Bug Report: Perceived model quality regression (""nerfed"" complaint)",https://github.com/anthropics/claude-code/issues/104171,nerfed; quality regression,False,closed
 2026-10-23,104493,[Bug] Low output quality,https://github.com/anthropics/claude-code/issues/104493,output quality,False,closed
@@ -57,3 +57,5 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-12-07,114984,[Bug] Token consumption increase and performance degradation with memory loss,https://github.com/anthropics/claude-code/issues/114984,degradation,False,open
 2026-12-08,115572,"[Bug] Agents ignore project standards and produce low-quality code, unverified ""done"" reports",https://github.com/anthropics/claude-code/issues/115572,low quality,False,open
 2026-12-09,115698,[Bug] Opus response quality appears degraded over the past week,https://github.com/anthropics/claude-code/issues/115698,degraded,False,open
+2026-12-10,116104,[Bug] Opus 4 output quality degraded compared to prior performance,https://github.com/anthropics/claude-code/issues/116104,degraded; output quality,False,open
+2026-12-10,116162,very low quality,https://github.com/anthropics/claude-code/issues/116162,low quality,False,open
