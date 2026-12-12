@@ -45,7 +45,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-11-03,107025,[Bug] Inconsistent output quality and faster-than-expected usage limit consumption,https://github.com/anthropics/claude-code/issues/107025,output quality,False,open
 2026-11-03,107049,"[Bug] Session quality degraded: poor assumptions, responses, and comprehension",https://github.com/anthropics/claude-code/issues/107049,degraded,False,open
 2026-11-05,107497,"[BUG] Auto mode degrades after short periods of reliability — reverts to Manual, ignores settings, blocks unattended runs",https://github.com/anthropics/claude-code/issues/107497,degrades,False,open
-2026-11-06,108042,Fable's long-session quality degrades: more rule violations per hour as the session grows,https://github.com/anthropics/claude-code/issues/108042,degrades,False,open
+2026-11-06,108042,Fable's long-session quality degrades: more rule violations per hour as the session grows,https://github.com/anthropics/claude-code/issues/108042,degrades,False,closed
 2026-11-11,109075,[Bug] Claude Code output quality regressing: weaker context retention and judgment,https://github.com/anthropics/claude-code/issues/109075,output quality,False,open
 2026-11-12,109396,[Bug] Agent severely degraded after enabling ultramode with max effort,https://github.com/anthropics/claude-code/issues/109396,degraded,False,open
 2026-11-15,110248,[BUG] Opus 5.5: extreme degradation of work quality after Fable 5.2 release,https://github.com/anthropics/claude-code/issues/110248,degradation,True,closed
@@ -59,3 +59,6 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-12-09,115698,[Bug] Opus response quality appears degraded over the past week,https://github.com/anthropics/claude-code/issues/115698,degraded,False,open
 2026-12-10,116104,[Bug] Opus 4 output quality degraded compared to prior performance,https://github.com/anthropics/claude-code/issues/116104,degraded; output quality,False,open
 2026-12-10,116162,very low quality,https://github.com/anthropics/claude-code/issues/116162,low quality,False,open
+2026-12-11,116231,[Bug] Claude Code output quality severely degraded for most tasks,https://github.com/anthropics/claude-code/issues/116231,degraded; output quality,False,open
+2026-12-11,116442,It has been getting worse for days: even minor tasks aren't being completed,https://github.com/anthropics/claude-code/issues/116442,getting worse,False,open
+2026-12-11,116477,"Huge degradation of all models since Dec 10, 2026",https://github.com/anthropics/claude-code/issues/116477,degradation,True,open
