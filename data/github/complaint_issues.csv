@@ -47,7 +47,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-11-05,107497,"[BUG] Auto mode degrades after short periods of reliability — reverts to Manual, ignores settings, blocks unattended runs",https://github.com/anthropics/claude-code/issues/107497,degrades,False,closed
 2026-11-06,108042,Fable's long-session quality degrades: more rule violations per hour as the session grows,https://github.com/anthropics/claude-code/issues/108042,degrades,False,closed
 2026-11-11,109075,[Bug] Claude Code output quality regressing: weaker context retention and judgment,https://github.com/anthropics/claude-code/issues/109075,output quality,False,open
-2026-11-12,109396,[Bug] Agent severely degraded after enabling ultramode with max effort,https://github.com/anthropics/claude-code/issues/109396,degraded,False,open
+2026-11-12,109396,[Bug] Agent severely degraded after enabling ultramode with max effort,https://github.com/anthropics/claude-code/issues/109396,degraded,False,closed
 2026-11-15,110248,[BUG] Opus 5.5: extreme degradation of work quality after Fable 5.2 release,https://github.com/anthropics/claude-code/issues/110248,degradation,True,closed
 2026-11-20,111315,"[BUG] [BUG] Severe Claude Code Pro usage degradation: 3 rate limits in 12 hours, repeated failures, ignored instructions and endless debugging loops",https://github.com/anthropics/claude-code/issues/111315,degradation,False,open
 2026-11-25,112157,The output quality increased tremendously however recently I am burning a way l…,https://github.com/anthropics/claude-code/issues/112157,output quality,True,closed
@@ -63,3 +63,5 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-12-11,116442,It has been getting worse for days: even minor tasks aren't being completed,https://github.com/anthropics/claude-code/issues/116442,getting worse,False,open
 2026-12-11,116477,"Huge degradation of all models since Dec 10, 2026",https://github.com/anthropics/claude-code/issues/116477,degradation,True,open
 2026-12-12,116730,[BUG] Claude Code capabilities are nerfed.,https://github.com/anthropics/claude-code/issues/116730,nerfed,False,open
+2026-12-13,116861,Request: investigate token waste with 0% task completion and Claude Code quality degradation since the IPO,https://github.com/anthropics/claude-code/issues/116861,degradation,True,open
+2026-12-13,116917,[Bug] Claude Code quality regression: unusable for technical and cybersecurity work,https://github.com/anthropics/claude-code/issues/116917,quality regression,False,open
