@@ -43,7 +43,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-11-02,106812,[Bug] Output quality regression: responses degraded to GPT-3.5-level,https://github.com/anthropics/claude-code/issues/106812,degraded; quality regression; output quality,False,closed
 2026-11-03,106938,[Bug] Frequent incorrect self-acknowledged errors and quality regression over past two weeks,https://github.com/anthropics/claude-code/issues/106938,quality regression,False,closed
 2026-11-03,107025,[Bug] Inconsistent output quality and faster-than-expected usage limit consumption,https://github.com/anthropics/claude-code/issues/107025,output quality,False,open
-2026-11-03,107049,"[Bug] Session quality degraded: poor assumptions, responses, and comprehension",https://github.com/anthropics/claude-code/issues/107049,degraded,False,open
+2026-11-03,107049,"[Bug] Session quality degraded: poor assumptions, responses, and comprehension",https://github.com/anthropics/claude-code/issues/107049,degraded,False,closed
 2026-11-05,107497,"[BUG] Auto mode degrades after short periods of reliability — reverts to Manual, ignores settings, blocks unattended runs",https://github.com/anthropics/claude-code/issues/107497,degrades,False,closed
 2026-11-06,108042,Fable's long-session quality degrades: more rule violations per hour as the session grows,https://github.com/anthropics/claude-code/issues/108042,degrades,False,closed
 2026-11-11,109075,[Bug] Claude Code output quality regressing: weaker context retention and judgment,https://github.com/anthropics/claude-code/issues/109075,output quality,False,open
@@ -54,7 +54,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-12-02,113493,Did Opus 5.5 get nerfed?,https://github.com/anthropics/claude-code/issues/113493,nerfed,True,open
 2026-12-02,113529,[BUG] Performance degradation: Claude 5.5 Opus quality regressed to Opus 5 level,https://github.com/anthropics/claude-code/issues/113529,degradation,True,open
 2026-12-07,114821,"Model produced low-quality, unthought output despite raised reasoning effort (claude-opus-5-5, claude.ai code session)",https://github.com/anthropics/claude-code/issues/114821,low quality,True,open
-2026-12-07,114984,[Bug] Token consumption increase and performance degradation with memory loss,https://github.com/anthropics/claude-code/issues/114984,degradation,False,open
+2026-12-07,114984,[Bug] Token consumption increase and performance degradation with memory loss,https://github.com/anthropics/claude-code/issues/114984,degradation,False,closed
 2026-12-08,115572,"[Bug] Agents ignore project standards and produce low-quality code, unverified ""done"" reports",https://github.com/anthropics/claude-code/issues/115572,low quality,False,open
 2026-12-09,115698,[Bug] Opus response quality appears degraded over the past week,https://github.com/anthropics/claude-code/issues/115698,degraded,False,open
 2026-12-10,116104,[Bug] Opus 4 output quality degraded compared to prior performance,https://github.com/anthropics/claude-code/issues/116104,degraded; output quality,False,open
@@ -65,3 +65,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-12-12,116730,[BUG] Claude Code capabilities are nerfed.,https://github.com/anthropics/claude-code/issues/116730,nerfed,False,open
 2026-12-13,116861,Request: investigate token waste with 0% task completion and Claude Code quality degradation since the IPO,https://github.com/anthropics/claude-code/issues/116861,degradation,True,open
 2026-12-13,116917,[Bug] Claude Code quality regression: unusable for technical and cybersecurity work,https://github.com/anthropics/claude-code/issues/116917,quality regression,False,open
+2026-12-14,116985,"Opus 5.5 quality regression since Dec 1 (worse since ~Dec 10): unrequested work, unverified ""done/works"" claims, forgetting decisions",https://github.com/anthropics/claude-code/issues/116985,quality regression,True,open
+2026-12-14,117113,"[Bug] Model intelligence noticeably degraded, output quality down ~40%",https://github.com/anthropics/claude-code/issues/117113,degraded; output quality,False,open
+2026-12-14,117169,"Severe quality regression since auto-update to 2.1.346 (Opus 5.5): ignores CLAUDE.md instructions, unrequested work, unverified 'verified' claims",https://github.com/anthropics/claude-code/issues/117169,quality regression,True,open
+2026-12-14,117222,[MODEL] Silently replaced the agreed browser tool with a different script mid-batch; output quality dropped and the user only noticed from the results,https://github.com/anthropics/claude-code/issues/117222,output quality,True,open
