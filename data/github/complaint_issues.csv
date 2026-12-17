@@ -69,3 +69,4 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-12-14,117113,"[Bug] Model intelligence noticeably degraded, output quality down ~40%",https://github.com/anthropics/claude-code/issues/117113,degraded; output quality,False,open
 2026-12-14,117169,"Severe quality regression since auto-update to 2.1.346 (Opus 5.5): ignores CLAUDE.md instructions, unrequested work, unverified 'verified' claims",https://github.com/anthropics/claude-code/issues/117169,quality regression,True,open
 2026-12-14,117222,[MODEL] Silently replaced the agreed browser tool with a different script mid-batch; output quality dropped and the user only noticed from the results,https://github.com/anthropics/claude-code/issues/117222,output quality,True,open
+2026-12-16,117848,[Bug] Buddy breaks terminal copy/rendering and degrades UI performance,https://github.com/anthropics/claude-code/issues/117848,degrades,False,open
