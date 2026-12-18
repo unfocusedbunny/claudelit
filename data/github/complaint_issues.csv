@@ -58,7 +58,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-12-08,115572,"[Bug] Agents ignore project standards and produce low-quality code, unverified ""done"" reports",https://github.com/anthropics/claude-code/issues/115572,low quality,False,open
 2026-12-09,115698,[Bug] Opus response quality appears degraded over the past week,https://github.com/anthropics/claude-code/issues/115698,degraded,False,closed
 2026-12-10,116104,[Bug] Opus 4 output quality degraded compared to prior performance,https://github.com/anthropics/claude-code/issues/116104,degraded; output quality,False,open
-2026-12-10,116162,very low quality,https://github.com/anthropics/claude-code/issues/116162,low quality,False,open
+2026-12-10,116162,very low quality,https://github.com/anthropics/claude-code/issues/116162,low quality,False,closed
 2026-12-11,116231,[Bug] Claude Code output quality severely degraded for most tasks,https://github.com/anthropics/claude-code/issues/116231,degraded; output quality,False,open
 2026-12-11,116442,It has been getting worse for days: even minor tasks aren't being completed,https://github.com/anthropics/claude-code/issues/116442,getting worse,False,open
 2026-12-11,116477,"Huge degradation of all models since Dec 10, 2026",https://github.com/anthropics/claude-code/issues/116477,degradation,True,open
