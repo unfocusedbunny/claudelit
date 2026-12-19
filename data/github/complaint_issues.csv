@@ -59,7 +59,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-12-09,115698,[Bug] Opus response quality appears degraded over the past week,https://github.com/anthropics/claude-code/issues/115698,degraded,False,closed
 2026-12-10,116104,[Bug] Opus 4 output quality degraded compared to prior performance,https://github.com/anthropics/claude-code/issues/116104,degraded; output quality,False,open
 2026-12-10,116162,very low quality,https://github.com/anthropics/claude-code/issues/116162,low quality,False,closed
-2026-12-11,116231,[Bug] Claude Code output quality severely degraded for most tasks,https://github.com/anthropics/claude-code/issues/116231,degraded; output quality,False,open
+2026-12-11,116231,[Bug] Claude Code output quality severely degraded for most tasks,https://github.com/anthropics/claude-code/issues/116231,degraded; output quality,False,closed
 2026-12-11,116442,It has been getting worse for days: even minor tasks aren't being completed,https://github.com/anthropics/claude-code/issues/116442,getting worse,False,open
 2026-12-11,116477,"Huge degradation of all models since Dec 10, 2026",https://github.com/anthropics/claude-code/issues/116477,degradation,True,open
 2026-12-12,116730,[BUG] Claude Code capabilities are nerfed.,https://github.com/anthropics/claude-code/issues/116730,nerfed,False,open
@@ -70,3 +70,4 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-12-14,117169,"Severe quality regression since auto-update to 2.1.346 (Opus 5.5): ignores CLAUDE.md instructions, unrequested work, unverified 'verified' claims",https://github.com/anthropics/claude-code/issues/117169,quality regression,True,open
 2026-12-14,117222,[MODEL] Silently replaced the agreed browser tool with a different script mid-batch; output quality dropped and the user only noticed from the results,https://github.com/anthropics/claude-code/issues/117222,output quality,True,open
 2026-12-16,117848,[Bug] Buddy breaks terminal copy/rendering and degrades UI performance,https://github.com/anthropics/claude-code/issues/117848,degrades,False,open
+2026-12-18,118326,[MODEL] severe degradation of service and unchecked claims,https://github.com/anthropics/claude-code/issues/118326,degradation,False,open
