@@ -53,7 +53,6 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-11-25,112157,The output quality increased tremendously however recently I am burning a way l…,https://github.com/anthropics/claude-code/issues/112157,output quality,True,closed
 2026-12-02,113493,Did Opus 5.5 get nerfed?,https://github.com/anthropics/claude-code/issues/113493,nerfed,True,open
 2026-12-02,113529,[BUG] Performance degradation: Claude 5.5 Opus quality regressed to Opus 5 level,https://github.com/anthropics/claude-code/issues/113529,degradation,True,open
-2026-12-07,114821,"Model produced low-quality, unthought output despite raised reasoning effort (claude-opus-5-5, claude.ai code session)",https://github.com/anthropics/claude-code/issues/114821,low quality,True,open
 2026-12-07,114984,[Bug] Token consumption increase and performance degradation with memory loss,https://github.com/anthropics/claude-code/issues/114984,degradation,False,closed
 2026-12-08,115572,"[Bug] Agents ignore project standards and produce low-quality code, unverified ""done"" reports",https://github.com/anthropics/claude-code/issues/115572,low quality,False,open
 2026-12-09,115698,[Bug] Opus response quality appears degraded over the past week,https://github.com/anthropics/claude-code/issues/115698,degraded,False,closed
