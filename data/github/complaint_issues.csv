@@ -20,7 +20,7 @@ date,number,title,url,matched_words,mentions_opus_5_5,state
 2026-10-01,98805,[Bug] Claude Code degraded response quality and instruction following regression,https://github.com/anthropics/claude-code/issues/98805,degraded,False,closed
 2026-10-02,98947,[Bug] Unexpected increase in API token usage and degraded performance,https://github.com/anthropics/claude-code/issues/98947,degraded,False,closed
 2026-10-05,99572,[Bug] Model performance degradation: Claude 5.5 Opus quality regressed to Opus 5 level,https://github.com/anthropics/claude-code/issues/99572,degradation,True,open
-2026-10-06,99860,[BUG]  Auto-compaction runs without user consent and degrades quality of long sessions,https://github.com/anthropics/claude-code/issues/99860,degrades,False,open
+2026-10-06,99860,[BUG]  Auto-compaction runs without user consent and degrades quality of long sessions,https://github.com/anthropics/claude-code/issues/99860,degrades,False,closed
 2026-10-06,99986,[Bug] Model performance regression: Unexpected degradation in output quality,https://github.com/anthropics/claude-code/issues/99986,degradation; output quality,False,closed
 2026-10-07,100311,[Model behavior] Instruction adherence degrades after switching subscription from Pro to Max (second occurrence),https://github.com/anthropics/claude-code/issues/100311,degrades,False,closed
 2026-10-07,100342,"Extreme quality degradation after Pro to Max switch: dropped fixes, flipped verdicts, unverified closures documented for 3rd time this year",https://github.com/anthropics/claude-code/issues/100342,degradation,True,closed
